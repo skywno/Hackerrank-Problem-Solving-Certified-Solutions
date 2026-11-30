@@ -1,7 +1,4 @@
-"""
-Author: Pavith Bambaravanage
-URL: https://github.com/Pavith19
-"""
+ 
 
 #!/bin/python3
 
@@ -21,18 +18,9 @@ import sys
 #
 
 def possibleChanges(usernames):
-    ans = []
-    for u in usernames:
-        if len(u) <= 1:
-            ans.append("NO")
-        for i in range(len(u) - 1):
-            if u[i] > u[i + 1]:
-                ans.append("YES")
-                break
-        else:
-            ans.append("NO")
-    return ans
-        
+    # Write your code here.
+    pass
+
 if __name__ == '__main__':
     fptr = open(os.environ['OUTPUT_PATH'], 'w')
 

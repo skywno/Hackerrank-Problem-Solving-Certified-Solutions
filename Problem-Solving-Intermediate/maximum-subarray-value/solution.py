@@ -1,7 +1,4 @@
-"""
-Author: Pavith Bambaravanage
-URL: https://github.com/Pavith19
-"""
+ 
 
 #!/bin/python3
 
@@ -20,24 +17,9 @@ import sys
 #
 
 def maxSubarrayValue(arr):
-    # Gets timeouts.
-    even = [0]
-    odd = [0]
-    for i in range(len(arr)):
-        if i % 2 == 0:
-            even.append(even[-1] + arr[i])
-            odd.append(odd[-1])
-        else:
-            even.append(even[-1])
-            odd.append(odd[-1] + arr[i])
-    ans = 0
-    for i in range(len(arr)):
-        for j in range(i + 1, len(arr) + 1):
-            a = even[j] - even[i]
-            b = odd[j] - odd[i]
-            ans = max(ans, (a - b)**2)
-    return ans
-    
+    # Write your code here.
+    pass
+
 if __name__ == '__main__':
     fptr = open(os.environ['OUTPUT_PATH'], 'w')
 

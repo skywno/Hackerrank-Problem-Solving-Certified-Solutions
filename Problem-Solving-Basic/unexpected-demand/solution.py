@@ -1,7 +1,4 @@
-"""
-Author: Pavith Bambaravanage
-URL: https://github.com/Pavith19
-"""
+ 
 
 #!/bin/python3
 
@@ -22,16 +19,9 @@ import sys
 #
 
 def filledOrders(order, k):
-    order.sort()
-    ans = 0
-    for x in order:
-        if x <= k:
-            ans += 1
-            k -= x
-        else:
-            break
-    return ans
-    
+    # Write your code here.
+    pass
+
 if __name__ == '__main__':
     fptr = open(os.environ['OUTPUT_PATH'], 'w')
 

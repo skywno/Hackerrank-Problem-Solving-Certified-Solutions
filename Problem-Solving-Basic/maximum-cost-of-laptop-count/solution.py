@@ -1,7 +1,4 @@
-"""
-Author: Pavith Bambaravanage
-URL: https://github.com/Pavith19
-"""
+ 
 
 #!/bin/python3
 
@@ -22,19 +19,8 @@ import sys
 
 
 def maxCost(cost, labels, dailyCount):
-    ans = 0
-    cur_cnt = 0
-    cur_cost = 0
-    for c, l in zip(cost, labels):
-        cur_cost += c
-        if l == "illegal":
-            continue
-        cur_cnt += 1
-        if cur_cnt == dailyCount:
-            ans = max(ans, cur_cost)
-            cur_cnt = 0
-            cur_cost = 0
-    return ans
+    # Write your code here.
+    pass
 
 if __name__ == '__main__':
     fptr = open(os.environ['OUTPUT_PATH'], 'w')

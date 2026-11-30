@@ -1,7 +1,4 @@
-"""
-Author: Pavith Bambaravanage
-URL: https://github.com/Pavith19
-"""
+ 
 
 #!/bin/python3
 
@@ -11,7 +8,6 @@ import random
 import re
 import sys
 
-from collections import defaultdict
 
 #
 # Complete the 'stringAnagram' function below.
@@ -23,15 +19,9 @@ from collections import defaultdict
 #
 
 def stringAnagram(dictionary, query):
-    d = defaultdict(int)
-    for w in dictionary:
-        d["".join(sorted(w))] += 1
-    ans = []
-    for w in query:
-        w = "".join(sorted(w))
-        ans.append(d[w] if w in d else 0)
-    return ans
-    
+    # Write your code here.
+    pass
+
 if __name__ == '__main__':
     fptr = open(os.environ['OUTPUT_PATH'], 'w')
 

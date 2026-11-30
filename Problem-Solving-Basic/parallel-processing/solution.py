@@ -1,7 +1,4 @@
-"""
-Author: Pavith Bambaravanage
-URL: https://github.com/Pavith19
-"""
+ 
 
 #!/bin/python3
 
@@ -23,16 +20,9 @@ import sys
 #
 
 def minTime(files, numCores, limit):
-    x = []
-    y = []
-    for f in files:
-        if f % numCores == 0:
-            x.append(f)
-        else:
-            y.append(f)
-    x.sort(reverse=True)
-    return (sum(x[:limit]) // numCores) + sum(x[limit:]) + sum(y)
-    
+    # Write your code here.
+    pass
+
 if __name__ == '__main__':
     fptr = open(os.environ['OUTPUT_PATH'], 'w')
 

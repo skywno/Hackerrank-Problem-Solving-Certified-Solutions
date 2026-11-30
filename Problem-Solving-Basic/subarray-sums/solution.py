@@ -1,7 +1,4 @@
-"""
-Author: Pavith Bambaravanage
-URL: https://github.com/Pavith19
-"""
+ 
 
 #!/bin/python3
 
@@ -22,13 +19,9 @@ import sys
 #
 
 def findSum(numbers, queries):
-    a = [0]
-    b = [0]
-    for x in numbers:
-        a.append(a[-1] + x)
-        b.append(b[-1] + (x == 0))
-    return [a[r] - a[l - 1] + x * (b[r] - b[l - 1]) for l, r, x in queries]
-    
+    # Write your code here.
+    pass
+
 if __name__ == '__main__':
     fptr = open(os.environ['OUTPUT_PATH'], 'w')
 

@@ -1,7 +1,4 @@
-"""
-Author: Pavith Bambaravanage
-URL: https://github.com/Pavith19
-"""
+ 
 
 #!/bin/python3
 
@@ -22,10 +19,9 @@ import sys
 #
 
 def getMinCost(crew_id, job_id):
-    crew_id.sort()
-    job_id.sort()
-    return sum(abs(c - j) for c, j in zip(crew_id, job_id))
-    
+    # Write your code here.
+    pass
+
 if __name__ == '__main__':
     fptr = open(os.environ['OUTPUT_PATH'], 'w')
 
